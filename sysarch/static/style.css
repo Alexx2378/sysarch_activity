@@ -1,0 +1,266 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1b4e91;
+  color: white;
+  padding: 15px 50px;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar .logo {
+  font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+header {
+  height: 70px; /* navbar height */
+}
+
+/* LOGIN CONTAINER (FIXED CENTERING) */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 70px); /* full height minus navbar */
+  margin-top: 5px; /* push below navbar */
+  box-sizing: border-box;
+}
+
+/* FORM BOX (logo + form side by side) */
+.form-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap; /* responsive */
+}
+
+/* LOGO */
+.login-logo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 400px;
+}
+
+.login-logo img {
+  width: 600px;
+  max-width: 100%;
+}
+
+/* LOGIN FORM */
+.login-form {
+  flex: 1;
+  max-width: 400px;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-form .options {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 0.9em;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background-color: #0056b3;
+}
+
+.login-form p {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-form p a {
+  color: red;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* REGISTER BOX (WIDER & MODERN) */
+.register-box {
+  display: none;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  width: 700px; /* 👈 wider instead of thin */
+  max-width: 95%;
+  transition: 0.3s ease;
+}
+
+/* Title */
+.register-box h2 {
+  text-align: center;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* GRID FORM */
+.grid-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* Columns */
+.form-column h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* Inputs */
+.form-column input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+/* Focus effect */
+.form-column input:focus {
+  border-color: #1b4e91;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(27, 78, 145, 0.15);
+}
+
+/* Footer (button area) */
+.form-footer {
+  grid-column: span 2;
+  text-align: center;
+}
+
+/* Button */
+.form-footer button {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #1b4e91, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-footer button:hover {
+  opacity: 0.9;
+}
+
+/* Text */
+.form-footer p {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.form-footer a {
+  color: #1b4e91;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Back button */
+.back-btn {
+  display: inline-block;
+  background: #ff4d4d;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+#messages {
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+
+#messages .success {
+    color: green;
+    font-weight: bold;
+}
+
+#messages .error {
+    color: red;
+    font-weight: bold;
+}

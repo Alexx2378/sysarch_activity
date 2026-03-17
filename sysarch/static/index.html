@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CCS Sit-in Monitoring System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+<div class="logo">College of Computer Studies Sit-in Monitoring System</div>
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Community ▼</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#" onclick="showLogin()">Login</a></li>
+<li><a href="#" onclick="showRegister()">Register</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- Messages -->
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    <div id="messages">
+      {% for category, message in messages %}
+        <div class="{{ category }}">{{ message }}</div>
+      {% endfor %}
+    </div>
+  {% endif %}
+{% endwith %}
+
+<!-- LOGIN CONTAINER -->
+<main class="login-container">
+
+  <!-- LOGIN -->
+  <div class="form-box" id="loginBox">
+
+    <div class="login-logo">
+      <img src="ccslogo.png" alt="CCS Logo">
+    </div>
+
+    <div class="login-form">
+      <h2>Login</h2>
+
+      <form id="loginForm" method="POST" action="/login">
+
+        <label>ID Number</label>
+        <input type="text" id="idNumber" placeholder="Enter ID Number">
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <div class="options">
+          <label><input type="checkbox"> Remember me</label>
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <p>Don't have an account? 
+        <a href="#" onclick="showRegister()">Register</a></p>
+
+      </form>
+    </div>
+
+  </div>
+
+
+<!--Register-->>
+<div class="register-box" id="registerBox">
+
+  <a class="back-btn" onclick="showLogin()">← Back</a>
+
+  <h2>Create Account</h2>
+  <p class="subtitle">Fill in your details to get started</p>
+
+  <form id="registerForm" class="grid-form"  method="POST" action="/register">
+
+    <!-- LEFT COLUMN -->
+    <div class="form-column">
+      <h3>Student Information</h3>
+
+      <input type="text" name="idNumber" placeholder="ID Number" required>
+      <input type="text" name="lastName" placeholder="Last Name" required>
+      <input type="text" name="firstName" placeholder="First Name" required>
+      <input type="text" name="middleName" placeholder="Middle Name">
+      <input type="text" name="course" placeholder="Course">
+      <input type="text" name="courseLevel" placeholder="Course Level">
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="form-column">
+      <h3>Account Details</h3>
+
+      <input type="email" name="email" placeholder="Email">
+      <input type="text" name="address" placeholder="Address">
+      <input type="password" name="password" placeholder="Password" required>
+      <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="form-footer">
+      <button type="submit">Create Account</button>
+
+      <p>Already have an account?
+        <a href="#" onclick="showLogin()">Login</a>
+      </p>
+    </div>
+
+  </form>
+</div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
