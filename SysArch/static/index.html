@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CCS Sit-in Monitoring System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+  <div class="logo">College of Computer Studies Sit-in Monitoring System</div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Community ▼</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#" onclick="showLogin()">Login</a></li>
+    <li><a href="#" onclick="showRegister()">Register</a></li>
+  </ul>
+</nav>
+</header>
+
+<main class="login-container">
+
+  <!-- LOGIN -->
+  <div class="form-box" id="loginBox">
+
+    <div class="login-logo">
+      <img src="ccslogo.png" alt="CCS Logo">
+    </div>
+
+    <div class="login-form">
+      <h2>Login</h2>
+
+      <form id="loginForm" method="POST" action="/login">
+
+        <label>ID Number</label>
+        <input type="text" placeholder="Enter ID Number" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter Password" required>
+
+        <div class="options">
+          <label class="remember">
+            <input type="checkbox">
+            <span>Remember me</span>
+          </label>
+
+          <a href="#" class="forgot">Forgot Password?</a>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <p>
+          Don't have an account?
+          <a href="#" onclick="showRegister()">Register</a>
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+
+  <!-- REGISTER -->
+  <div class="register-box" id="registerBox">
+
+    <a class="back-btn" onclick="showLogin()">← Back</a>
+
+    <h2>Create Account</h2>
+    <p class="subtitle">Fill in your details to get started</p>
+
+    <form id="registerForm" class="grid-form" method="POST" action="/register">
+
+      <!-- LEFT -->
+      <div class="form-column">
+        <h3>Student Information</h3>
+
+        <input type="text" name="idNumber" placeholder="ID Number" required>
+        <input type="text" name="lastName" placeholder="Last Name" required>
+        <input type="text" name="firstName" placeholder="First Name" required>
+        <input type="text" name="middleName" placeholder="Middle Name">
+
+        <!-- COURSE DROPDOWN -->
+        <label>Course</label>
+        <select name="course" required>
+          <option value="" disabled selected>Select Course</option>
+          <option value="Information Technology">Information Technology</option>
+          <option value="Computer Science">Computer Science</option>
+        </select>
+
+        <!-- YEAR LEVEL DROPDOWN -->
+        <label>Year Level</label>
+        <select name="courseLevel" required>
+          <option value="" disabled selected>Select Year Level</option>
+          <option value="1">1st Year</option>
+          <option value="2">2nd Year</option>
+          <option value="3">3rd Year</option>
+          <option value="4">4th Year</option>
+        </select>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="form-column">
+        <h3>Account Details</h3>
+
+        <input type="email" name="email" placeholder="Email">
+        <input type="text" name="address" placeholder="Address">
+        <input type="password" name="password" placeholder="Password" required>
+        <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="form-footer">
+        <button type="submit">Create Account</button>
+
+        <p>
+          Already have an account?
+          <a href="#" onclick="showLogin()">Login</a>
+        </p>
+      </div>
+
+    </form>
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

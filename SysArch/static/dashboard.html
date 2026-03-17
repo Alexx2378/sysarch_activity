@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CCS Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="dashboard-navbar">
+  <div class="dashboard-logo">CCS Sit-in Monitoring System</div>
+
+  <ul class="dashboard-nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Community</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Logout</a></li>
+  </ul>
+</header>
+
+<!-- SIDEBAR + CONTENT -->
+<div class="dashboard-container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-user">
+      <img src="ccslogo.png" alt="User Logo">
+      <p>Welcome, Student</p>
+    </div>
+
+    <ul class="sidebar-menu">
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">My Courses</a></li>
+      <li><a href="#">Sit-in Records</a></li>
+      <li><a href="#">Settings</a></li>
+    </ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="dashboard-main">
+    <h1>Dashboard</h1>
+
+    <div class="cards-container">
+      <div class="card">
+        <h3>Total Courses</h3>
+        <p>5</p>
+      </div>
+
+      <div class="card">
+        <h3>Pending Sit-ins</h3>
+        <p>2</p>
+      </div>
+
+      <div class="card">
+        <h3>Completed Sit-ins</h3>
+        <p>12</p>
+      </div>
+
+      <div class="card">
+        <h3>Notifications</h3>
+        <p>3</p>
+      </div>
+    </div>
+
+    <!-- Example Table -->
+    <div class="table-container">
+      <h2>Recent Sit-ins</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Course</th>
+            <th>Instructor</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>03/17/2026</td>
+            <td>Information Technology</td>
+            <td>Prof. Smith</td>
+            <td>Completed</td>
+          </tr>
+          <tr>
+            <td>03/18/2026</td>
+            <td>Computer Science</td>
+            <td>Prof. Johnson</td>
+            <td>Pending</td>
+          </tr>
+          <tr>
+            <td>03/19/2026</td>
+            <td>Information Technology</td>
+            <td>Prof. Allen</td>
+            <td>Completed</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+</body>
+</html>
