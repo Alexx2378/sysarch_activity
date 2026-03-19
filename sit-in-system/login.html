@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CCS Sit-in Monitoring System - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">College of Computer Studies Sit-in Monitoring System</div>
+    <ul class="nav-links">
+      <li><a href="login.html">Home</a></li>
+      <li><a href="#">Community ▼</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="login-container">
+
+  <!-- LOGIN FORM BOX -->
+  <div class="form-box">
+
+    <!-- LOGO -->
+    <div class="login-logo">
+      <img src="ccslogo.png" alt="CCS Logo">
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div class="login-form">
+      <h2>Login</h2>
+
+      <form id="loginForm" method="POST">
+
+        <label for="idNumber">ID Number</label>
+        <input type="text" id="idNumber" placeholder="Enter ID Number" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter Password" required>
+
+        <!-- OPTIONS -->
+        <div class="options">
+          <label class="remember">
+            <input type="checkbox">
+            <span>Remember me</span>
+          </label>
+          <a href="#" class="forgot">Forgot Password?</a>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <!-- REGISTER LINK -->
+        <p>
+          Don't have an account? 
+          <a href="register.html">Register</a>
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+</body>
+</html>

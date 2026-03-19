@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">Dashboard</div>
+
+    <nav class="nav-links">
+      <a href="#" id="notification-link"><i class="fa-solid fa-bell"></i> Notification</a>
+      <a href="#" id="home-link"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#" id="edit-profile-link"><i class="fa-solid fa-user"></i> Edit Profile</a>
+      <a href="#" id="history-link"><i class="fa-solid fa-clock-rotate-left"></i> History</a>
+      <a href="#" id="reservation-link"><i class="fa-solid fa-calendar-check"></i> Reservation</a>
+      <a href="login.html" class="logout-btn">Log out</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME PAGE -->
+    <section id="home-page" class="page active-page">
+      <div class="dashboard-container">
+        <!-- Student Card -->
+        <section class="card student-card">
+          <div class="card-header">
+            <i class="fa-solid fa-user-graduate"></i>
+            <span>Student Information</span>
+          </div>
+
+          <div class="profile-section">
+            <img src="https://via.placeholder.com/120" alt="Student Profile" class="profile-img">
+            <h3>Alexandra Santillan Formentera</h3>
+            <p class="student-role">BSIT Student</p>
+          </div>
+
+          <div class="info-list">
+            <div class="info-item">
+              <i class="fa-solid fa-user"></i>
+              <span><strong>Name:</strong> Alexandra Santillan Formentera</span>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-book"></i>
+              <span><strong>Course:</strong> BSIT</span>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-layer-group"></i>
+              <span><strong>Year:</strong> 3</span>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span><strong>Email:</strong> formenteralex@gmail.com</span>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span><strong>Address:</strong> C.Rodriguez, Capitol, Cebu City</span>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-clock"></i>
+              <span><strong>Session:</strong> 30</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Announcement Card -->
+        <section class="card announcement-card">
+          <div class="card-header">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>Announcement</span>
+          </div>
+
+          <div class="announcement-list">
+            <div class="announcement-item">
+              <h4>CCS Admin | 2026-Feb-11</h4>
+              <p>Stay updated with the latest campus activities, laboratory schedules, and important department notices.</p>
+            </div>
+
+            <div class="announcement-item">
+              <h4>CCS Admin | 2024-May-08</h4>
+              <p>Important Announcement! We are excited to announce the launch of our new website. Explore our latest updates and services now.</p>
+            </div>
+
+            <div class="announcement-item">
+              <h4>CCS Admin | 2024-Apr-20</h4>
+              <p>Please check your reservation status regularly to avoid conflicts in your lab schedules.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Rules Card -->
+        <section class="card rules-card">
+          <div class="card-header">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span>Rules and Regulation</span>
+          </div>
+
+          <div class="rules-content">
+            <h2>University of Cebu</h2>
+            <h3>COLLEGE OF INFORMATION & COMPUTER STUDIES</h3>
+            <h4>LABORATORY RULES AND REGULATIONS</h4>
+            <p>To avoid embarrassment and maintain camaraderie with your friends and superiors at our laboratories, please observe the following:</p>
+            <ol>
+              <li>Maintain silence, proper decorum, and discipline inside the laboratory. Mobile phones, walkmans, and other personal equipment must be switched off.</li>
+              <li>Games are not allowed inside the lab. This includes computer-related games, card games, and other activities that may disturb the operation of the lab.</li>
+              <li>Surfing the Internet is allowed only with the permission of the instructor. Downloading and installing software are strictly prohibited.</li>
+              <li>Observe cleanliness at all times. Do not leave trash or unnecessary materials on the tables.</li>
+              <li>Eating, drinking, and vandalism are strictly prohibited inside the laboratory.</li>
+            </ol>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- EDIT PROFILE PAGE -->
+    <section id="edit-profile-page" class="page">
+      <div class="form-page-wrapper">
+        <h2 class="page-title">Edit Profile</h2>
+
+        <form class="simple-form">
+          <div class="simple-form-row">
+            <label for="student-id">ID Number:</label>
+            <input type="text" id="student-id" value="2379866">
+          </div>
+
+          <div class="simple-form-row">
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name" value="Formentera">
+          </div>
+
+          <div class="simple-form-row">
+            <label for="first-name">First Name:</label>
+            <input type="text" id="first-name" value="Alexandra">
+          </div>
+
+          <div class="simple-form-row">
+            <label for="middle-name">Middle Name:</label>
+            <input type="text" id="middle-name" value="Santillan">
+          </div>
+
+          <div class="simple-form-row">
+            <label for="course">Course:</label>
+            <input type="text" id="course" value="BSIT">
+          </div>
+
+          <div class="simple-form-row">
+            <label for="year-level">Year Level:</label>
+            <input type="text" id="year-level" value="3">
+          </div>
+
+          <div class="simple-form-row">
+            <label for="email">Email:</label>
+            <input type="email" id="email" value="formenteralex@gmail.com">
+          </div>
+
+          <div class="simple-form-row">
+            <label for="address">Address:</label>
+            <input type="text" id="address" value="C.Rodriguez, Capitol, Cebu City">
+          </div>
+
+          <div class="simple-form-actions">
+            <button type="submit" class="primary-btn">Save</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- NOTIFICATION PAGE -->
+    <section id="notification-page" class="page">
+      <div class="placeholder-page">
+        <h2>Notifications</h2>
+        <p>No new notifications at the moment.</p>
+      </div>
+    </section>
+
+    <!-- HISTORY PAGE -->
+    <section id="history-page" class="page">
+      <div class="placeholder-page">
+        <h2>History</h2>
+        <p>Your activity history will appear here.</p>
+      </div>
+    </section>
+
+    <!-- RESERVATION PAGE -->
+    <section id="reservation-page" class="page">
+      <div class="form-page-wrapper">
+        <h2 class="page-title">Reservation</h2>
+
+        <form class="simple-form">
+          <div class="simple-form-row">
+            <label>ID Number:</label>
+            <input type="text" value="2379866">
+          </div>
+
+          <div class="simple-form-row">
+            <label>Student Name:</label>
+            <input type="text" value="Leandro Cabalda Ocarol">
+          </div>
+
+          <div class="simple-form-row">
+            <label>Purpose:</label>
+            <input type="text" value="C Programming">
+          </div>
+
+          <div class="simple-form-row">
+            <label>Lab:</label>
+            <input type="text" value="524">
+          </div>
+
+          <div class="simple-form-actions left-align">
+            <button type="submit" class="primary-btn">Submit</button>
+          </div>
+
+          <div class="simple-form-row">
+            <label>Time In:</label>
+            <input type="time">
+          </div>
+
+          <div class="simple-form-row">
+            <label>Date:</label>
+            <input type="date">
+          </div>
+
+          <div class="simple-form-row">
+            <label>Remaining Session:</label>
+            <input type="text" value="30">
+          </div>
+
+          <div class="simple-form-actions left-align">
+            <button type="button" class="primary-btn">Reserve</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
